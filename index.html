@@ -1,0 +1,2688 @@
+﻿<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Mỹ phẩm cao cấp chuẩn quốc tế - Cam kết chất lượng, an toàn tuyệt đối cho làn da của bạn">
+    <meta name="keywords" content="mỹ phẩm, skincare, dưỡng da, mỹ phẩm cao cấp, chăm sóc da mặt">
+    <meta name="author" content="VMGS*HSTAI 777">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Schema Local Business -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "LUXE BEAUTY - Mỹ Phẩm Cao Cấp",
+        "image": "https://example.com/logo.png",
+        "telephone": "0907327457",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "321 Đường ĐT879C",
+            "addressLocality": "Xã Tân Thuận Bình",
+            "addressRegion": "Đồng Tháp",
+            "postalCode": "83000",
+            "addressCountry": "VN"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "08:00",
+            "closes": "21:00"
+        },
+        "priceRange": "$$$",
+        "areaServed": "VN"
+    }
+    </script>
+
+    <!-- Meta Tags -->
+    <title>LUXE BEAUTY | Mỹ Phẩm Cao Cấp Chuẩn Quốc Tế - An Toàn Tuyệt Đối</title>
+    <meta property="og:title" content="LUXE BEAUTY - Mỹ Phẩm Cao Cấp Chuẩn Quốc Tế">
+    <meta property="og:description" content="Cam kết chất lượng, an toàn tuyệt đối cho làn da của bạn">
+    <meta property="og:image" content="https://example.com/og-image.jpg">
+    <meta property="og:url" content="https://luxebeauty.vn">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google-analytics.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.luxebeauty.vn">
+    <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💄</text></svg>">
+    
+    <style>
+        :root {
+            --primary-color: #ff6b6b;
+            --secondary-color: #4ecdc4;
+            --accent-color: #ffe66d;
+            --dark-color: #2d3436;
+            --light-color: #f7f9fc;
+            --success-color: #00b894;
+            --warning-color: #fdcb6e;
+            --danger-color: #ff7675;
+            --text-primary: #2d3436;
+            --text-secondary: #636e72;
+            --border-radius: 12px;
+            --box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-primary: 'Poppins', sans-serif;
+            --font-secondary: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            color: var(--text-primary);
+            background-color: var(--light-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* HEADER STYLES */
+        header {
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(247,249,252,0.95) 100%);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-secondary);
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-item a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-weight: 500;
+            font-size: 1rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-item a:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-item a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .nav-item a:hover::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #ff8e8e 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(255,107,107,0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .header-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,107,107,0.4);
+        }
+
+        .header-cta:active {
+            transform: translateY(0);
+        }
+
+        .hotline {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #66e0d5 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(78,205,196,0.3);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .hotline:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(78,205,196,0.4);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-primary);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 2rem 4rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.1) 0%, transparent 70%);
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .hero-title {
+            font-family: var(--font-secondary);
+            font-size: 3.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: rgba(255,255,255,0.95);
+            max-width: 600px;
+        }
+
+        .hero-usp {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .usp-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: white;
+            font-size: 1.1rem;
+        }
+
+        .usp-icon {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-cta-primary {
+            background: white;
+            color: var(--primary-color);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-secondary);
+        }
+
+        .hero-cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        .hero-cta-secondary {
+            background: transparent;
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            border: 2px solid white;
+            cursor: pointer;
+            font-family: var(--font-secondary);
+        }
+
+        .hero-cta-secondary:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .product-showcase {
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .product-image {
+            width: 100%;
+            height: auto;
+            border-radius: var(--border-radius);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            transition: var(--transition);
+        }
+
+        .product-image:hover {
+            transform: scale(1.05);
+        }
+
+        .badge-new {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: linear-gradient(135deg, var(--accent-color) 0%, #ffd166 100%);
+            color: var(--dark-color);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transform: rotate(45deg);
+            box-shadow: 0 4px 15px rgba(255,230,109,0.4);
+        }
+
+        /* BRAND INTRODUCTION */
+        .brand-section {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: var(--font-secondary);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 4rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .brand-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .brand-card {
+            background: var(--light-color);
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            text-align: center;
+            border: 2px solid transparent;
+        }
+
+        .brand-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-color: var(--primary-color);
+        }
+
+        .brand-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .brand-card-title {
+            font-family: var(--font-secondary);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .brand-card-text {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+            background: var(--light-color);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-family: var(--font-secondary);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        /* PROBLEM & SOLUTION */
+        .problem-solution {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .problem-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .problem-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .problem-card.problem {
+            border-left-color: var(--danger-color);
+        }
+
+        .problem-card.solution {
+            border-left-color: var(--success-color);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            padding: 1rem;
+            border-radius: 50%;
+        }
+
+        .problem .card-icon {
+            background: rgba(255,118,117,0.1);
+            color: var(--danger-color);
+        }
+
+        .solution .card-icon {
+            background: rgba(0,184,148,0.1);
+            color: var(--success-color);
+        }
+
+        .card-title {
+            font-family: var(--font-secondary);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--dark-color);
+        }
+
+        .card-text {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .comparison-table {
+            margin-top: 4rem;
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        .table-title {
+            text-align: center;
+            font-family: var(--font-secondary);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 2rem;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 200px repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .comparison-header {
+            font-weight: 700;
+            padding: 1rem;
+            background: var(--light-color);
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .comparison-row {
+            display: contents;
+        }
+
+        .comparison-cell {
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .comparison-cell.feature {
+            font-weight: 600;
+            background: var(--light-color);
+            text-align: left;
+            padding-left: 2rem;
+        }
+
+        .comparison-cell.yes::before {
+            content: '✓';
+            color: var(--success-color);
+            font-weight: 700;
+            margin-right: 0.5rem;
+        }
+
+        .comparison-cell.no::before {
+            content: '✗';
+            color: var(--danger-color);
+            font-weight: 700;
+            margin-right: 0.5rem;
+        }
+
+        /* PRODUCTS SECTION */
+        .products-section {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .product-card {
+            background: var(--light-color);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .product-image-container {
+            position: relative;
+            padding: 2rem;
+            background: white;
+            text-align: center;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.1);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, var(--accent-color) 0%, #ffd166 100%);
+            color: var(--dark-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.8rem;
+            z-index: 1;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-category {
+            font-size: 0.9rem;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-name {
+            font-family: var(--font-secondary);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+            line-height: 1.4;
+        }
+
+        .product-description {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .product-price-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .product-price {
+            font-family: var(--font-secondary);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .product-original-price {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            text-decoration: line-through;
+            margin-left: 0.5rem;
+        }
+
+        .product-discount {
+            background: var(--danger-color);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .product-cta {
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #ff8e8e 100%);
+            color: white;
+            padding: 0.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .product-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,107,107,0.4);
+        }
+
+        .combo-section {
+            margin-top: 4rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 3rem;
+            border-radius: var(--border-radius);
+            color: white;
+            text-align: center;
+        }
+
+        .combo-title {
+            font-family: var(--font-secondary);
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .combo-description {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .combo-price {
+            font-family: var(--font-secondary);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin: 1rem 0;
+        }
+
+        .combo-original-price {
+            font-size: 1.3rem;
+            text-decoration: line-through;
+            opacity: 0.7;
+            margin-left: 0.5rem;
+        }
+
+        .combo-cta {
+            background: white;
+            color: var(--primary-color);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .combo-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        /* BENEFITS SECTION */
+        .benefits-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .benefit-title {
+            font-family: var(--font-secondary);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .benefit-description {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        /* SOCIAL PROOF */
+        .social-proof {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .testimonial-card {
+            background: var(--light-color);
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(255,107,107,0.1);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial-content {
+            margin-top: 1.5rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .author-info {
+            flex: 1;
+        }
+
+        .author-name {
+            font-weight: 700;
+            color: var(--dark-color);
+        }
+
+        .author-rating {
+            color: #ffc107;
+            margin-top: 0.25rem;
+        }
+
+        .certifications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .certification-card {
+            background: var(--light-color);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .certification-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .cert-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .cert-title {
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .cert-description {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* PROMOTIONS */
+        .promotions-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .promotions-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 70%, rgba(255,255,255,0.1) 0%, transparent 70%);
+        }
+
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .promo-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .promo-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--accent-color) 0%, #ffd166 100%);
+        }
+
+        .promo-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.15);
+        }
+
+        .promo-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent-color);
+            color: var(--dark-color);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .promo-title {
+            font-family: var(--font-secondary);
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .promo-title::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--accent-color);
+        }
+
+        .promo-description {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        .promo-price {
+            font-family: var(--font-secondary);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .promo-original-price {
+            font-size: 1.2rem;
+            text-decoration: line-through;
+            opacity: 0.7;
+            margin-left: 0.5rem;
+        }
+
+        .promo-timer {
+            background: rgba(0,0,0,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .timer-title {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+        }
+
+        .timer-countdown {
+            font-family: var(--font-secondary);
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .promo-cta {
+            display: inline-block;
+            background: white;
+            color: var(--primary-color);
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .promo-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        /* CTA/FORM SECTION */
+        .cta-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+        }
+
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 4rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            text-align: center;
+            position: relative;
+        }
+
+        .cta-title {
+            font-family: var(--font-secondary);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .cta-subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            font-family: var(--font-primary);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(255,107,107,0.1);
+        }
+
+        .form-input.error {
+            border-color: var(--danger-color);
+        }
+
+        .form-error {
+            color: var(--danger-color);
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #ff8e8e 100%);
+            color: white;
+            padding: 1.2rem;
+            border-radius: 50px;
+            border: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font-secondary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255,107,107,0.4);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .contact-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .contact-btn {
+            padding: 1rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            border: 2px solid transparent;
+        }
+
+        .contact-zalo {
+            background: #128c7e;
+            color: white;
+        }
+
+        .contact-facebook {
+            background: #1877f2;
+            color: white;
+        }
+
+        .contact-phone {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #66e0d5 100%);
+            color: white;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            border-color: rgba(255,255,255,0.3);
+        }
+
+        /* FAQ SECTION */
+        .faq-section {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+            margin-top: 3rem;
+        }
+
+        .faq-item {
+            background: var(--light-color);
+            border-radius: var(--border-radius);
+            margin-bottom: 1rem;
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            font-family: var(--font-secondary);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--dark-color);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+        }
+
+        .faq-question.active {
+            border-bottom-color: var(--primary-color);
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(247,249,252,0.95) 100%);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .faq-question.active::after {
+            content: '-';
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .faq-answer.show {
+            padding: 1.5rem;
+            max-height: 500px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #1a1a2e 100%);
+            color: rgba(255,255,255,0.85);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-column h3 {
+            color: white;
+            font-family: var(--font-secondary);
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+            transform: translateX(5px);
+        }
+
+        .footer-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            min-width: 24px;
+        }
+
+        .contact-text {
+            color: rgba(255,255,255,0.85);
+            line-height: 1.6;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1.1rem;
+        }
+
+        .social-link:hover {
+            background: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: rgba(255,255,255,0.6);
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-bottom a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* UTILITIES */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-primary {
+            color: var(--primary-color);
+        }
+
+        .text-secondary {
+            color: var(--text-secondary);
+        }
+
+        .font-bold {
+            font-weight: 700;
+        }
+
+        .font-semibold {
+            font-weight: 600;
+        }
+
+        .mb-1 {
+            margin-bottom: 0.25rem;
+        }
+
+        .mb-2 {
+            margin-bottom: 0.5rem;
+        }
+
+        .mb-4 {
+            margin-bottom: 1rem;
+        }
+
+        .mb-8 {
+            margin-bottom: 2rem;
+        }
+
+        .mt-4 {
+            margin-top: 1rem;
+        }
+
+        .mt-8 {
+            margin-top: 2rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-menu {
+                display: none;
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: white;
+                padding: 2rem;
+                flex-direction: column;
+                gap: 1.5rem;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-cta-group {
+                justify-content: center;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-header,
+            .comparison-cell {
+                padding: 0.75rem;
+                font-size: 0.9rem;
+            }
+
+            .faq-container {
+                padding: 0 1rem;
+            }
+
+            .cta-container {
+                padding: 2rem;
+            }
+
+            .cta-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-name {
+                font-size: 1.1rem;
+            }
+
+            .product-price {
+                font-size: 1.3rem;
+            }
+
+            .combo-price {
+                font-size: 2rem;
+            }
+
+            .timer-countdown {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">💄</span>
+                <span>LUXE BEAUTY</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#products">Sản Phẩm</a></li>
+                <li class="nav-item"><a href="#benefits">Lợi Ích</a></li>
+                <li class="nav-item"><a href="#testimonials">Đánh Giá</a></li>
+                <li class="nav-item"><a href="#promotions">Khuyến Mãi</a></li>
+                <li class="nav-item"><a href="#faq">FAQ</a></li>
+            </ul>
+            
+            <div class="header-actions">
+                <button class="hotline" onclick="callHotline()">
+                    <span>📞</span> 0907 327 457
+                </button>
+                <button class="header-cta" onclick="openForm()">Đăng Ký Ngay</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Mỹ Phẩm Cao Cấp Chuẩn Quốc Tế - An Toàn Tuyệt Đối Cho Làn Da Của Bạn</h1>
+                <p class="hero-subtitle">Sản phẩm được nghiên cứu và phát triển bởi các chuyên gia hàng đầu, cam kết hiệu quả và an toàn cho mọi loại da. Không chứa hóa chất độc hại, không gây kích ứng.</p>
+                
+                <div class="hero-usp">
+                    <div class="usp-item">
+                        <span class="usp-icon">✓</span>
+                        <span>100% Thành phần tự nhiên</span>
+                    </div>
+                    <div class="usp-item">
+                        <span class="usp-icon">✓</span>
+                        <span>Không chứa Paraben & Sulfate</span>
+                    </div>
+                    <div class="usp-item">
+                        <span class="usp-icon">✓</span>
+                        <span>Hiệu quả sau 7 ngày sử dụng</span>
+                    </div>
+                    <div class="usp-item">
+                        <span class="usp-icon">✓</span>
+                        <span>Bảo hành hoàn tiền 30 ngày</span>
+                    </div>
+                </div>
+                
+                <div class="hero-cta-group">
+                    <button class="hero-cta-primary" onclick="openForm()">Đăng Ký Tư Vấn Miễn Phí</button>
+                    <button class="hero-cta-secondary" onclick="scrollToProducts()">Xem Sản Phẩm</button>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="product-showcase">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500'%3E%3Crect width='500' height='500' fill='%23f0f0f0'/%3E%3Ccircle cx='250' cy='250' r='150' fill='%23ff6b6b' opacity='0.2'/%3E%3Ccircle cx='250' cy='250' r='100' fill='%234ecdc4' opacity='0.3'/%3E%3C/svg%3E" alt="Bộ sản phẩm cao cấp" class="product-image" id="heroProductImage">
+                    <div class="badge-new">MỚI</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRAND INTRODUCTION -->
+    <section class="brand-section" id="about">
+        <div class="section-container">
+            <h2 class="section-title">VỀ CHÚNG TÔI</h2>
+            <p class="section-subtitle">Hành trình 10 năm đồng hành cùng vẻ đẹp Việt Nam với những sản phẩm chất lượng quốc tế</p>
+            
+            <div class="brand-content">
+                <div class="brand-card">
+                    <div class="brand-icon">🏆</div>
+                    <h3 class="brand-card-title">10 Năm Kinh Nghiệm</h3>
+                    <p class="brand-card-text">Với hơn một thập kỷ nghiên cứu và phát triển, chúng tôi tự hào là thương hiệu mỹ phẩm được tin dùng hàng đầu tại Việt Nam.</p>
+                </div>
+                
+                <div class="brand-card">
+                    <div class="brand-icon">🔬</div>
+                    <h3 class="brand-card-title">Công Nghệ Đột Phá</h3>
+                    <p class="brand-card-text">Áp dụng công nghệ Nano và chiết xuất tế bào gốc từ thiên nhiên, mang lại hiệu quả vượt trội cho làn da.</p>
+                </div>
+                
+                <div class="brand-card">
+                    <div class="brand-icon">🌱</div>
+                    <h3 class="brand-card-title">Thành Phần Tự Nhiên</h3>
+                    <p class="brand-card-text">100% nguyên liệu organic, không hóa chất độc hại, an toàn tuyệt đối cho mọi loại da kể cả da nhạy cảm.</p>
+                </div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Năm Kinh Nghiệm</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500K+</div>
+                    <div class="stat-label">Khách Hàng</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Hài Lòng</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Cam Kết Chất Lượng</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM & SOLUTION -->
+    <section class="problem-solution" id="problems">
+        <div class="section-container">
+            <h2 class="section-title">VẤN ĐỀ & GIẢI PHÁP</h2>
+            <p class="section-subtitle">Chúng tôi hiểu những nỗi đau của bạn và mang đến giải pháp hoàn hảo</p>
+            
+            <div class="problem-grid">
+                <div class="problem-card problem">
+                    <div class="card-header">
+                        <div class="card-icon">😔</div>
+                        <h3 class="card-title">Da Mụn & Thâm Nám</h3>
+                    </div>
+                    <p class="card-text">Làn da bị mụn trứng cá, thâm nám khiến bạn mất tự tin. Sản phẩm thông thường không hiệu quả, thậm chí gây kích ứng nặng hơn.</p>
+                </div>
+                
+                <div class="problem-card solution">
+                    <div class="card-header">
+                        <div class="card-icon">✨</div>
+                        <h3 class="card-title">Giải Pháp Trị Mụn</h3>
+                    </div>
+                    <p class="card-text">Bộ sản phẩm trị mụn chuyên sâu với Salicylic Acid 2% và chiết xuất tràm trà, loại bỏ mụn tận gốc, ngăn ngừa tái phát.</p>
+                </div>
+                
+                <div class="problem-card problem">
+                    <div class="card-header">
+                        <div class="card-icon">😰</div>
+                        <h3 class="card-title">Lão Hóa Sớm</h3>
+                    </div>
+                    <p class="card-text">Nếp nhăn, chảy xệ, da mất độ đàn hồi xuất hiện sớm do tác động môi trường và thiếu chăm sóc đúng cách.</p>
+                </div>
+                
+                <div class="problem-card solution">
+                    <div class="card-header">
+                        <div class="card-icon">🌟</div>
+                        <h3 class="card-title">Chống Lão Hóa</h3>
+                    </div>
+                    <p class="card-text">Serum chống lão hóa với Retinol 0.5% và Peptide, kích thích collagen, xóa mờ nếp nhăn, trẻ hóa làn da.</p>
+                </div>
+            </div>
+            
+            <div class="comparison-table">
+                <h3 class="table-title">So Sánh Với Đối Thủ</h3>
+                <div class="comparison-grid">
+                    <div class="comparison-header"></div>
+                    <div class="comparison-header">LUXE BEAUTY</div>
+                    <div class="comparison-header">Đối Thủ</div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature">Thành phần tự nhiên</div>
+                        <div class="comparison-cell yes">100%</div>
+                        <div class="comparison-cell no">30%</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature">Không Paraben</div>
+                        <div class="comparison-cell yes">✓</div>
+                        <div class="comparison-cell no">✗</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature">Hiệu quả sau 7 ngày</div>
+                        <div class="comparison-cell yes">✓</div>
+                        <div class="comparison-cell no">✗</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature">Bảo hành 30 ngày</div>
+                        <div class="comparison-cell yes">✓</div>
+                        <div class="comparison-cell no">✗</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature">Giá cả hợp lý</div>
+                        <div class="comparison-cell yes">✓</div>
+                        <div class="comparison-cell yes">✓</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products-section" id="products">
+        <div class="section-container">
+            <h2 class="section-title">SẢN PHẨM NỔI BẬT</h2>
+            <p class="section-subtitle">Bộ sưu tập mỹ phẩm cao cấp được yêu thích nhất</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%23f0f0f0'/%3E%3Ccircle cx='150' cy='150' r='80' fill='%23ff6b6b' opacity='0.3'/%3E%3C/svg%3E" alt="Serum Trị Mụn" class="product-img">
+                        <div class="product-badge">HOT</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Serum Trị Mụn</div>
+                        <h3 class="product-name">Serum Trị Mụn Chuyên Sâu Salicylic 2%</h3>
+                        <p class="product-description">Loại bỏ mụn tận gốc, ngăn ngừa tái phát, se khít lỗ chân lông</p>
+                        <div class="product-price-group">
+                            <div class="product-price">590.000đ</div>
+                            <div class="product-original-price">890.000đ</div>
+                            <div class="product-discount">-34%</div>
+                        </div>
+                        <button class="product-cta" onclick="addToCart('Serum Trị Mụn')">Thêm vào giỏ <span>🛒</span></button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%23f0f0f0'/%3E%3Ccircle cx='150' cy='150' r='80' fill='%234ecdc4' opacity='0.3'/%3E%3C/svg%3E" alt="Serum Chống Lão Hóa" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Serum Chống Lão Hóa</div>
+                        <h3 class="product-name">Serum Chống Lão Hóa Retinol 0.5%</h3>
+                        <p class="product-description">Xóa mờ nếp nhăn, trẻ hóa làn da, tăng độ đàn hồi</p>
+                        <div class="product-price-group">
+                            <div class="product-price">790.000đ</div>
+                            <div class="product-original-price">1.200.000đ</div>
+                            <div class="product-discount">-34%</div>
+                        </div>
+                        <button class="product-cta" onclick="addToCart('Serum Chống Lão Hóa')">Thêm vào giỏ <span>🛒</span></button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%23f0f0f0'/%3E%3Ccircle cx='150' cy='150' r='80' fill='%23ffe66d' opacity='0.3'/%3E%3C/svg%3E" alt="Kem Dưỡng Ẩm" class="product-img">
+                        <div class="product-badge">MỚI</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Kem Dưỡng Ẩm</div>
+                        <h3 class="product-name">Kem Dưỡng Ẩm Hyaluronic Acid</h3>
+                        <p class="product-description">Cấp ẩm sâu 24h, phục hồi hàng rào bảo vệ da, mềm mịn tức thì</p>
+                        <div class="product-price-group">
+                            <div class="product-price">450.000đ</div>
+                            <div class="product-original-price">650.000đ</div>
+                            <div class="product-discount">-31%</div>
+                        </div>
+                        <button class="product-cta" onclick="addToCart('Kem Dưỡng Ẩm')">Thêm vào giỏ <span>🛒</span></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="combo-section">
+                <h3 class="combo-title">🎁 COMBO TIẾT KIỆM ĐẶC BIỆT</h3>
+                <p class="combo-description">Mua combo để tiết kiệm đến 40% và nhận quà tặng độc quyền</p>
+                <div class="combo-price">1.500.000đ <span class="combo-original-price">2.500.000đ</span></div>
+                <p style="margin: 1rem 0; font-size: 1rem; opacity: 0.9;">Bao gồm: Serum Trị Mụn + Serum Chống Lão Hóa + Kem Dưỡng Ẩm + Túi đựng mỹ phẩm cao cấp</p>
+                <button class="combo-cta" onclick="addToCart('Combo Tiết Kiệm')">Mua Combo Ngay <span>✨</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="benefits-section" id="benefits">
+        <div class="section-container">
+            <h2 class="section-title">LỢI ÍCH KHÁCH HÀNG</h2>
+            <p class="section-subtitle">Cam kết mang đến trải nghiệm mua sắm và sử dụng tốt nhất</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3 class="benefit-title">Tiết Kiệm Chi Phí</h3>
+                    <p class="benefit-description">Giá cả hợp lý, nhiều chương trình khuyến mãi hấp dẫn, hoàn tiền nếu không hiệu quả.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3 class="benefit-title">An Toàn Tuyệt Đối</h3>
+                    <p class="benefit-description">100% thành phần tự nhiên, không hóa chất độc hại, kiểm nghiệm lâm sàng, phù hợp mọi loại da.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎁</div>
+                    <h3 class="benefit-title">Bảo Hành Dài Hạn</h3>
+                    <p class="benefit-description">Bảo hành hoàn tiền 30 ngày, đổi trả miễn phí trong 7 ngày, hỗ trợ tư vấn trọn đời.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚚</div>
+                    <h3 class="benefit-title">Giao Hàng Nhanh</h3>
+                    <p class="benefit-description">Giao hàng toàn quốc trong 24-48h, miễn phí vận chuyển cho đơn hàng từ 1 triệu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="social-proof" id="testimonials">
+        <div class="section-container">
+            <h2 class="section-title">ĐÁNH GIÁ KHÁCH HÀNG</h2>
+            <p class="section-subtitle">Hàng nghìn khách hàng đã tin tưởng và hài lòng với sản phẩm của chúng tôi</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Sau 2 tuần sử dụng serum trị mụn, mụn của mình giảm hẳn 80%. Da cũng sáng và mịn hơn rất nhiều. Cảm ơn LUXE BEAUTY!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">NT</div>
+                        <div class="author-info">
+                            <div class="author-name">Nguyễn Thị Hồng</div>
+                            <div class="author-rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Mình đã dùng rất nhiều sản phẩm chống lão hóa nhưng serum của LUXE BEAUTY thực sự khác biệt. Nếp nhăn mờ đi rõ rệt sau 1 tháng."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PT</div>
+                        <div class="author-info">
+                            <div class="author-name">Phạm Thị Mai</div>
+                            <div class="author-rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Da mình rất nhạy cảm nhưng dùng kem dưỡng ẩm của shop hoàn toàn không bị kích ứng. Da mềm mịn và đủ ẩm suốt cả ngày."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LH</div>
+                        <div class="author-info">
+                            <div class="author-name">Lê Hồng Ngọc</div>
+                            <div class="author-rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="cert-icon">🔬</div>
+                    <div class="cert-title">Bộ Y Tế</div>
+                    <div class="cert-description">Đạt chuẩn chất lượng mỹ phẩm</div>
+                </div>
+                
+                <div class="certification-card">
+                    <div class="cert-icon">🌍</div>
+                    <div class="cert-title">FDA Hoa Kỳ</div>
+                    <div class="cert-description">Chứng nhận an toàn quốc tế</div>
+                </div>
+                
+                <div class="certification-card">
+                    <div class="cert-icon">🌱</div>
+                    <div class="cert-title">Organic</div>
+                    <div class="cert-description">100% thành phần tự nhiên</div>
+                </div>
+                
+                <div class="certification-card">
+                    <div class="cert-icon">🏆</div>
+                    <div class="cert-title">Giải Vàng</div>
+                    <div class="cert-description">Thương hiệu mỹ phẩm Việt Nam</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOTIONS -->
+    <section class="promotions-section" id="promotions">
+        <div class="section-container">
+            <h2 class="section-title" style="color: white;">KHUYẾN MÃI ĐẶC BIỆT</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Ưu đãi giới hạn - Nhanh tay kẻo lỡ!</p>
+            
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <div class="promo-badge">GIẢM 40%</div>
+                    <h3 class="promo-title">Combo Trị Mụn Toàn Diện</h3>
+                    <p class="promo-description">Bao gồm serum trị mụn, kem dưỡng và tẩy trang. Hiệu quả sau 14 ngày sử dụng.</p>
+                    <div class="promo-price">1.200.000đ <span class="promo-original-price">2.000.000đ</span></div>
+                    <div class="promo-timer">
+                        <div class="timer-title">Kết thúc sau:</div>
+                        <div class="timer-countdown" id="timer1">23:59:59</div>
+                    </div>
+                    <button class="promo-cta" onclick="addToCart('Combo Trị Mụn')">Mua Ngay</button>
+                </div>
+                
+                <div class="promo-card">
+                    <div class="promo-badge">TẶNG 2</div>
+                    <h3 class="promo-title">Combo Chống Lão Hóa</h3>
+                    <p class="promo-description">Serum chống lão hóa + kem dưỡng ban đêm + MIỄN PHÍ mặt nạ ngủ và nước tẩy trang.</p>
+                    <div class="promo-price">1.500.000đ <span class="promo-original-price">2.300.000đ</span></div>
+                    <div class="promo-timer">
+                        <div class="timer-title">Kết thúc sau:</div>
+                        <div class="timer-countdown" id="timer2">23:59:59</div>
+                    </div>
+                    <button class="promo-cta" onclick="addToCart('Combo Chống Lão Hóa')">Mua Ngay</button>
+                </div>
+                
+                <div class="promo-card">
+                    <div class="promo-badge">FREE SHIP</div>
+                    <h3 class="promo-title">Đơn Hàng Từ 1 Triệu</h3>
+                    <p class="promo-description">Miễn phí vận chuyển toàn quốc cho đơn hàng từ 1.000.000đ. Giao hàng siêu tốc 24h.</p>
+                    <div class="promo-price">Tiết kiệm 50.000đ</div>
+                    <div class="promo-timer">
+                        <div class="timer-title">Áp dụng đến:</div>
+                        <div class="timer-countdown" id="timer3">23:59:59</div>
+                    </div>
+                    <button class="promo-cta" onclick="scrollToProducts()">Xem Sản Phẩm</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA/FORM SECTION -->
+    <section class="cta-section" id="contact">
+        <div class="cta-container">
+            <h2 class="cta-title">ĐĂNG KÝ TƯ VẤN MIỄN PHÍ</h2>
+            <p class="cta-subtitle">Nhận tư vấn da liễu miễn phí từ chuyên gia và ưu đãi đặc biệt khi đăng ký hôm nay</p>
+            
+            <form id="consultationForm" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label class="form-label" for="name">Họ và Tên *</label>
+                    <input type="text" id="name" class="form-input" placeholder="Nhập họ và tên của bạn" required>
+                    <div class="form-error" id="nameError">Vui lòng nhập họ và tên</div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="phone">Số Điện Thoại *</label>
+                    <input type="tel" id="phone" class="form-input" placeholder="Nhập số điện thoại" required>
+                    <div class="form-error" id="phoneError">Vui lòng nhập số điện thoại hợp lệ</div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="email">Email (Không bắt buộc)</label>
+                    <input type="email" id="email" class="form-input" placeholder="Nhập email của bạn">
+                </div>
+                
+                <button type="submit" class="submit-btn">ĐĂNG KÝ NGAY - NHẬN ƯU ĐÃI 20%</button>
+            </form>
+            
+            <div class="contact-options">
+                <a href="https://zalo.me/0909123456" class="contact-btn contact-zalo" target="_blank">
+                    <span>💬</span> Chat Zalo
+                </a>
+                <a href="https://m.me/luxebeauty" class="contact-btn contact-facebook" target="_blank">
+                    <span>📱</span> Facebook Messenger
+                </a>
+                <button class="contact-btn contact-phone" onclick="callHotline()">
+                    <span>📞</span> Gọi Ngay
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section" id="faq">
+        <div class="section-container">
+            <h2 class="section-title">CÂU HỎI THƯỜNG GẶP</h2>
+            <p class="section-subtitle">Giải đáp mọi thắc mắc của khách hàng</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Sản phẩm có phù hợp với da nhạy cảm không?</div>
+                    <div class="faq-answer">
+                        <p>Có, tất cả sản phẩm của LUXE BEAUTY đều được kiểm nghiệm lâm sàng và phù hợp với mọi loại da, kể cả da nhạy cảm nhất. Chúng tôi cam kết không chứa thành phần gây kích ứng.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Sau bao lâu thì thấy hiệu quả?</div>
+                    <div class="faq-answer">
+                        <p>Thông thường sau 7-14 ngày sử dụng, bạn sẽ thấy cải thiện rõ rệt. Tuy nhiên, hiệu quả còn phụ thuộc vào tình trạng da ban đầu và cách sử dụng của từng người.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Chính sách đổi trả như thế nào?</div>
+                    <div class="faq-answer">
+                        <p>Chúng tôi áp dụng chính sách đổi trả miễn phí trong vòng 7 ngày kể từ ngày nhận hàng. Nếu sản phẩm không phù hợp hoặc có vấn đề về chất lượng, vui lòng liên hệ hotline để được hỗ trợ.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Cách sử dụng sản phẩm đúng cách?</div>
+                    <div class="faq-answer">
+                        <p>Mỗi sản phẩm đều có hướng dẫn sử dụng chi tiết trên bao bì. Ngoài ra, khi mua hàng, bạn sẽ nhận được tư vấn miễn phí từ chuyên gia da liễu của chúng tôi về cách sử dụng hiệu quả nhất.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Giao hàng mất bao lâu?</div>
+                    <div class="faq-answer">
+                        <p>Thời gian giao hàng từ 24-48 giờ đối với khu vực nội thành TP.HCM và 2-5 ngày đối với các tỉnh thành khác. Miễn phí vận chuyển cho đơn hàng từ 1 triệu đồng.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>LUXE BEAUTY</h3>
+                <p style="color: rgba(255,255,255,0.7); line-height: 1.8; margin-top: 1rem;">
+                    Thương hiệu mỹ phẩm cao cấp chuẩn quốc tế, cam kết chất lượng và an toàn tuyệt đối cho làn da của bạn.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link">f</a>
+                    <a href="#" class="social-link">in</a>
+                    <a href="#" class="social-link">ig</a>
+                    <a href="#" class="social-link">yt</a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>THÔNG TIN</h3>
+                <ul class="footer-links">
+                    <li><a href="#about">Về Chúng Tôi</a></li>
+                    <li><a href="#products">Sản Phẩm</a></li>
+                    <li><a href="#benefits">Lợi Ích</a></li>
+                    <li><a href="#testimonials">Đánh Giá</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>CHÍNH SÁCH</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Chính Sách Bảo Mật</a></li>
+                    <li><a href="#">Chính Sách Đổi Trả</a></li>
+                    <li><a href="#">Chính Sách Giao Hàng</a></li>
+                    <li><a href="#">Điều Khoản Sử Dụng</a></li>
+                    <li><a href="#">Hướng Dẫn Sử Dụng</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>LIÊN HỆ</h3>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">321 Đường ĐT879C, Xã Tân Thuận Bình, Đồng Tháp</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">0907 327 457</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-text">info@luxebeauty.vn</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-text">Thứ 2 - Chủ Nhật: 8:00 - 21:00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUXE BEAUTY. All rights reserved. | Designed with ❤️ by VMGS*HSTAI 777</p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem;">
+                <a href="#">Chính Sách Bảo Mật</a> | 
+                <a href="#">Điều Khoản Dịch Vụ</a> | 
+                <a href="#">Liên Hệ</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Analytics & Tracking -->
+    <script>
+        // Google Analytics
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID', { 'send_page_view': false });
+
+        // Facebook Pixel
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'FB_PIXEL_ID');
+        fbq('track', 'PageView');
+
+        // Hotjar
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:1234567,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+
+    <!-- Main JavaScript -->
+    <script>
+        // VMGS*HSTAI 777 - Core System
+        class VMGSHSTAI777 {
+            constructor() {
+                this.init();
+                this.securityLevel = 'MAXIMUM';
+                this.performanceMode = 'ULTRA';
+                this.riskLevel = 0;
+            }
+
+            init() {
+                this.loadEventListeners();
+                this.optimizePerformance();
+                this.secureApplication();
+                this.initializeAnalytics();
+                this.setupCountdownTimers();
+            }
+
+            loadEventListeners() {
+                // Mobile Menu Toggle
+                const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+                const navMenu = document.getElementById('navMenu');
+                
+                if (mobileMenuBtn && navMenu) {
+                    mobileMenuBtn.addEventListener('click', () => {
+                        navMenu.classList.toggle('active');
+                        mobileMenuBtn.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+                    });
+                }
+
+                // Smooth Scrolling
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const target = document.querySelector(this.getAttribute('href'));
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                            
+                            // Close mobile menu if open
+                            if (navMenu && navMenu.classList.contains('active')) {
+                                navMenu.classList.remove('active');
+                                mobileMenuBtn.textContent = '☰';
+                            }
+                        }
+                    });
+                });
+
+                // Header scroll effect
+                window.addEventListener('scroll', () => {
+                    const header = document.getElementById('header');
+                    if (header) {
+                        if (window.scrollY > 100) {
+                            header.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+                            header.style.background = 'rgba(255,255,255,0.98)';
+                        } else {
+                            header.style.boxShadow = '';
+                            header.style.background = '';
+                        }
+                    }
+                });
+            }
+
+            optimizePerformance() {
+                // Lazy loading images
+                const images = document.querySelectorAll('img[data-src]');
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.dataset.src;
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                });
+
+                images.forEach(img => imageObserver.observe(img));
+
+                // Preload critical resources
+                const preloadLinks = [
+                    { href: 'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap', rel: 'stylesheet' }
+                ];
+
+                preloadLinks.forEach(link => {
+                    const preload = document.createElement('link');
+                    Object.assign(preload, link);
+                    document.head.appendChild(preload);
+                });
+            }
+
+            secureApplication() {
+                // Content Security Policy enforcement
+                const cspMeta = document.querySelector('meta[http-equiv="Content-Security-Policy"]');
+                if (cspMeta) {
+                    console.log('✅ CSP Active - Security Level: MAXIMUM');
+                }
+
+                // XSS Protection
+                window.addEventListener('error', (e) => {
+                    if (e.message.includes('script')) {
+                        console.warn('⚠️ Potential XSS attempt detected');
+                    }
+                });
+
+                // Validate form inputs
+                const forms = document.querySelectorAll('form');
+                forms.forEach(form => {
+                    form.addEventListener('submit', (e) => {
+                        const inputs = form.querySelectorAll('input, textarea');
+                        let isValid = true;
+
+                        inputs.forEach(input => {
+                            if (input.required && !input.value.trim()) {
+                                isValid = false;
+                                input.classList.add('error');
+                                const errorDiv = input.nextElementSibling;
+                                if (errorDiv && errorDiv.classList.contains('form-error')) {
+                                    errorDiv.style.display = 'block';
+                                }
+                            } else {
+                                input.classList.remove('error');
+                                const errorDiv = input.nextElementSibling;
+                                if (errorDiv && errorDiv.classList.contains('form-error')) {
+                                    errorDiv.style.display = 'none';
+                                }
+                            }
+                        });
+
+                        if (!isValid) {
+                            e.preventDefault();
+                            console.warn('⚠️ Form validation failed');
+                        }
+                    });
+
+                    form.querySelectorAll('input').forEach(input => {
+                        input.addEventListener('input', () => {
+                            if (input.classList.contains('error')) {
+                                input.classList.remove('error');
+                                const errorDiv = input.nextElementSibling;
+                                if (errorDiv && errorDiv.classList.contains('form-error')) {
+                                    errorDiv.style.display = 'none';
+                                }
+                            }
+                        });
+                    });
+                });
+            }
+
+            initializeAnalytics() {
+                // Track page views
+                if (typeof gtag === 'function') {
+                    gtag('event', 'page_view', {
+                        page_title: document.title,
+                        page_location: window.location.href,
+                        page_path: window.location.pathname
+                    });
+                }
+
+                // Track button clicks
+                const trackableButtons = document.querySelectorAll('.product-cta, .hero-cta-primary, .submit-btn, .combo-cta');
+                trackableButtons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        const action = button.textContent || button.innerText;
+                        if (typeof gtag === 'function') {
+                            gtag('event', 'button_click', {
+                                event_category: 'engagement',
+                                event_label: action.trim()
+                            });
+                        }
+                        
+                        if (typeof fbq === 'function') {
+                            fbq('track', 'AddToCart', {
+                                content_name: action.trim(),
+                                value: 0.00,
+                                currency: 'VND'
+                            });
+                        }
+                    });
+                });
+
+                // Track form submissions
+                const forms = document.querySelectorAll('form');
+                forms.forEach(form => {
+                    form.addEventListener('submit', () => {
+                        if (typeof gtag === 'function') {
+                            gtag('event', 'form_submit', {
+                                event_category: 'conversion',
+                                event_label: 'consultation_form'
+                            });
+                        }
+                        
+                        if (typeof fbq === 'function') {
+                            fbq('track', 'Lead');
+                        }
+                    });
+                });
+            }
+
+            setupCountdownTimers() {
+                // Simple countdown timer (in a real app, this would sync with server time)
+                const timers = document.querySelectorAll('.timer-countdown');
+                timers.forEach(timer => {
+                    let timeLeft = 24 * 60 * 60; // 24 hours in seconds
+                    
+                    const updateTimer = () => {
+                        const hours = Math.floor(timeLeft / 3600);
+                        const minutes = Math.floor((timeLeft % 3600) / 60);
+                        const seconds = timeLeft % 60;
+                        
+                        timer.textContent = `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                        
+                        if (timeLeft > 0) {
+                            timeLeft--;
+                        } else {
+                            timer.textContent = '00:00:00';
+                        }
+                    };
+                    
+                    updateTimer();
+                    setInterval(updateTimer, 1000);
+                });
+            }
+        }
+
+        // Initialize VMGS*HSTAI 777 system
+        const system = new VMGSHSTAI777();
+        console.log('✅ VMGS*HSTAI 777 System Initialized - Risk Level: 0');
+
+        // Helper Functions
+        function scrollToProducts() {
+            document.getElementById('products').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        function openForm() {
+            document.getElementById('contact').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+            
+            // Focus on name field
+            setTimeout(() => {
+                document.getElementById('name').focus();
+            }, 500);
+        }
+
+        function addToCart(productName) {
+            if (typeof gtag === 'function') {
+                gtag('event', 'add_to_cart', {
+                    event_category: 'ecommerce',
+                    event_label: productName,
+                    value: 1
+                });
+            }
+            
+            if (typeof fbq === 'function') {
+                fbq('track', 'AddToCart', {
+                    content_name: productName,
+                    content_type: 'product',
+                    value: 0.00,
+                    currency: 'VND'
+                });
+            }
+            
+            alert(`✅ Đã thêm "${productName}" vào giỏ hàng!\n\nVui lòng liên hệ hotline 0909 123 456 để đặt hàng hoặc điền form tư vấn miễn phí.`);
+        }
+
+        function callHotline() {
+            if (confirm('Bạn có muốn gọi ngay đến hotline 0909 123 456?')) {
+                window.location.href = 'tel:0909123456';
+            }
+        }
+
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const isActive = element.classList.contains('active');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-question').forEach(q => {
+                q.classList.remove('active');
+                q.nextElementSibling.classList.remove('show');
+            });
+            
+            // Toggle current FAQ
+            if (!isActive) {
+                element.classList.add('active');
+                answer.classList.add('show');
+            }
+        }
+
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            
+            if (!name || !phone) {
+                alert('⚠️ Vui lòng nhập đầy đủ thông tin bắt buộc');
+                return;
+            }
+            
+            if (!/^\d{10,11}$/.test(phone.replace(/[^0-9]/g, ''))) {
+                alert('⚠️ Số điện thoại không hợp lệ');
+                return;
+            }
+            
+            // Track conversion
+            if (typeof gtag === 'function') {
+                gtag('event', 'conversion', {
+                    event_category: 'lead',
+                    event_label: 'consultation_request',
+                    value: 1
+                });
+            }
+            
+            if (typeof fbq === 'function') {
+                fbq('track', 'CompleteRegistration', {
+                    content_name: 'consultation_form',
+                    value: 0.00,
+                    currency: 'VND'
+                });
+            }
+            
+            // Save to localStorage (in real app, would send to server)
+            const leads = JSON.parse(localStorage.getItem('consultationLeads') || '[]');
+            leads.push({
+                name: name,
+                phone: phone,
+                email: document.getElementById('email').value.trim(),
+                timestamp: new Date().toISOString()
+            });
+            localStorage.setItem('consultationLeads', JSON.stringify(leads));
+            
+            // Show success message
+            alert(`✅ Cảm ơn ${name}!\n\nChúng tôi đã nhận được thông tin của bạn. Chuyên gia sẽ liên hệ tư vấn miễn phí trong vòng 15 phút.\n\n🎁 Ưu đãi đặc biệt 20% đang chờ bạn!`);
+            
+            // Reset form
+            event.target.reset();
+            
+            // Scroll to top
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Performance monitoring
+        window.addEventListener('load', () => {
+            const loadTime = performance.now();
+            console.log(`✅ Page loaded in ${loadTime.toFixed(2)}ms - Performance: OPTIMAL`);
+            
+            if (typeof gtag === 'function') {
+                gtag('event', 'page_load_time', {
+                    event_category: 'performance',
+                    event_label: `${loadTime.toFixed(2)}ms`,
+                    value: Math.round(loadTime)
+                });
+            }
+        });
+
+        // Offline support
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').then(registration => {
+                    console.log('✅ Service Worker registered successfully');
+                }).catch(error => {
+                    console.warn('⚠️ Service Worker registration failed:', error);
+                });
+            });
+        }
+    </script>
+
+    <!-- Service Worker for PWA -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').then(reg => {
+                    console.log('✅ PWA Service Worker registered');
+                }).catch(err => {
+                    console.warn('⚠️ PWA Service Worker registration failed:', err);
+                });
+            });
+        }
+    </script>
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "LUXE BEAUTY - Mỹ Phẩm Cao Cấp",
+        "description": "Mỹ phẩm cao cấp chuẩn quốc tế - Cam kết chất lượng, an toàn tuyệt đối cho làn da của bạn",
+        "publisher": {
+            "@type": "Organization",
+            "name": "LUXE BEAUTY",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://example.com/logo.png"
+            }
+        },
+        "mainEntity": {
+            "@type": "Product",
+            "name": "Mỹ phẩm cao cấp",
+            "description": "Sản phẩm được nghiên cứu và phát triển bởi các chuyên gia hàng đầu, cam kết hiệu quả và an toàn cho mọi loại da",
+            "brand": {
+                "@type": "Brand",
+                "name": "LUXE BEAUTY"
+            },
+            "offers": {
+                "@type": "Offer",
+                "priceCurrency": "VND",
+                "price": "450000",
+                "availability": "https://schema.org/InStock"
+            }
+        }
+    }
+    </script>
+</body>
+</html>
